@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anderson Souza | Viagens & Passagens Aéreas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="container">
+      <div class="brand">
+        <span class="brand-logo">AS</span>
+        <div class="brand-text">
+          <h1>Anderson Souza</h1>
+          <p>Consultor em Passagens Aéreas</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#pontos">Programa de Pontos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / INÍCIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Viajar com segurança, conforto e o melhor custo-benefício.</h2>
+          <p>
+            A <strong>consultoria personalizada</strong> do Anderson Souza encontra a melhor
+            opção de passagem para você, usando milhas, promoções e tarifas especiais.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#pontos" class="btn primary">Simular pontos</a>
+            <a href="#contato" class="btn outline">Falar com Anderson</a>
+          </div>
+
+          <div class="hero-badges">
+            <span>✈ Mais de  X anos de experiência</span>
+            <span>⭐ Atendimento 100% personalizado</span>
+            <span>💳 Opções com milhas e pontos</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <h3>Busca rápida de passagens</h3>
+            <p>Protótipo de formulário</p>
+          </div>
+          <form class="hero-form">
+            <div class="form-group">
+              <label for="origem">Origem</label>
+              <input type="text" id="origem" placeholder="Ex: São Paulo (GRU)">
+            </div>
+            <div class="form-group">
+              <label for="destino">Destino</label>
+              <input type="text" id="destino" placeholder="Ex: Fortaleza (FOR)">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ida">Data de ida</label>
+                <input type="date" id="ida">
+              </div>
+              <div class="form-group">
+                <label for="volta">Data de volta</label>
+                <input type="date" id="volta">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="passageiros">Passageiros</label>
+              <select id="passageiros">
+                <option value="1">1 adulto</option>
+                <option value="2">2 passageiros</option>
+                <option value="3">3 passageiros</option>
+                <option value="4">4 passageiros</option>
+              </select>
+            </div>
+            <button type="button" class="btn full">Simular consulta</button>
+            <p class="hero-note">* Formulário apenas ilustrativo para o protótipo.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Serviços</h2>
+          <p>O que o Anderson pode fazer por você antes, durante e depois da viagem.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Passagens nacionais e internacionais</h3>
+            <p>
+              Pesquisa das melhores tarifas em diversas companhias, horários e conexões,
+              de acordo com o seu perfil e necessidade.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔁</div>
+            <h3>Remarcação e suporte</h3>
+            <p>
+              Mudança de data, horário ou rota com orientação completa sobre taxas,
+              regras das companhias e alternativas.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">💺</div>
+            <h3>Escolha de assentos</h3>
+            <p>
+              Suporte para seleção de assentos, prioridades de embarque e
+              serviços adicionais quando disponíveis.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">💳</div>
+            <h3>Uso de milhas e pontos</h3>
+            <p>
+              Análise das suas milhas e programas de fidelidade para usar da forma
+              mais inteligente na compra das passagens.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMA DE PONTOS -->
+    <section id="pontos" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Programa de Pontos Anderson+</h2>
+          <p>
+            Um programa de fidelidade para clientes frequentes, com <strong>simulação de pontos em tempo real</strong>.
+          </p>
+        </header>
+
+        <div class="loyalty-grid">
+          <div class="loyalty-info">
+            <h3>Como funciona o programa</h3>
+            <ul>
+              <li>⭐ A cada R$ 1,00 gasto em passagens, você acumula pontos.</li>
+              <li>⭐ Clientes Prata, Ouro e Diamante acumulam ainda mais pontos.</li>
+              <li>⭐ Os pontos podem ser usados em descontos, upgrades ou benefícios exclusivos.</li>
+            </ul>
+
+            <div class="tiers">
+              <div class="tier">
+                <h4>Bronze</h4>
+                <p>Até 499 pontos - Clientes iniciantes no programa.</p>
+              </div>
+              <div class="tier">
+                <h4>Prata</h4>
+                <p>De 500 a 1.499 pontos - Vantagens em promoções selecionadas.</p>
+              </div>
+              <div class="tier">
+                <h4>Ouro</h4>
+                <p>De 1.500 a 2.999 pontos - Prioridade em atendimento.</p>
+              </div>
+              <div class="tier">
+                <h4>Diamante</h4>
+                <p>Acima de 3.000 pontos - Benefícios exclusivos a definir.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="loyalty-simulator">
+            <h3>Simulador de pontos</h3>
+            <form id="formPontos" class="loyalty-form">
+              <div class="form-group">
+                <label for="valorCompra">Valor da compra (R$)</label>
+                <input type="number" id="valorCompra" placeholder="Ex: 1200" min="0" step="0.01" required>
+              </div>
+
+              <div class="form-group">
+                <label for="categoriaCliente">Categoria do cliente</label>
+                <select id="categoriaCliente">
+                  <option value="bronze">Bronze (1x pontos)</option>
+                  <option value="prata">Prata (1,2x pontos)</option>
+                  <option value="ouro">Ouro (1,5x pontos)</option>
+                  <option value="diamante">Diamante (2x pontos)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="pontosAtuais">Pontos já acumulados</label>
+                <input type="number" id="pontosAtuais" placeholder="Ex: 300" min="0" step="1" value="0">
+              </div>
+
+              <button type="submit" class="btn full">Calcular pontos</button>
+            </form>
+
+            <div id="resultadoPontos" class="resultado-pontos">
+              <p>Preencha os dados e clique em <strong>Calcular pontos</strong>.</p>
+            </div>
+
+            <p class="loyalty-note">
+              * Todos os valores e regras acima são apenas ilustrativos para este protótipo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Fale com Anderson</h2>
+          <p>
+            Tire dúvidas, peça cotações e receba sugestões de rotas e horários.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Atendimento personalizado</h3>
+            <p>
+              Atendimento via WhatsApp, telefone e e-mail.  
+              No site final, este bloco poderá estar integrado diretamente com o WhatsApp oficial do Anderson.
+            </p>
+
+            <ul class="contact-list">
+              <li>📱 WhatsApp: (19)91694 -1740</li>
+              <li>📧 E-mail: contato@andersonsouza.com (exemplo)</li>
+              <li>📍 Atende clientes em todo o Brasil</li>
+            </ul>
+
+            <a href="#" class="btn primary">Chamar no WhatsApp</a>
+          </div>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" placeholder="Seu nome">
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="seuemail@exemplo.com">
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" rows="4" placeholder="Conte um pouco sobre a sua próxima viagem..."></textarea>
+            </div>
+            <button type="button" class="btn full">Enviar (protótipo)</button>
+            <p class="contact-note">
+              * Formulário ilustrativo. No sistema final será integrado com e-mail/WhatsApp.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="anoAtual"></span> Anderson Souza - Consultoria em Passagens Aéreas. Protótipo desenvolvido por HLSOLUTIONS 360.</p>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
